@@ -11,5 +11,3 @@ If you are interested in contributing or have good examples I'd love to hear fro
 
 
 
-# svgRUserGuide 
-The svgRUserGuide needs to be reviewed. The source Rmds are available. Any contributions are appreciated. 
