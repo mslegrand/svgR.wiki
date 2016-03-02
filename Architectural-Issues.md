@@ -1,8 +1,5 @@
 
-
-# Major architectural issues: 
-
-## Elements are not exported
+### Elements are not exported
 In order to prevent name space pollution, element functions are not exported, but rather to be used in the scope of an svgR call. This has ramifications that create multiple issues
 
 ## Evaluation of an svgR Call
