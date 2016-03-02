@@ -1,0 +1,1 @@
+The most recent version, tag v.0.7, has the xml package replaced with R6-class package
