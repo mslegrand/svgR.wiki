@@ -2,13 +2,13 @@
 ### Elements are not exported
 In order to prevent name space pollution, element functions are not exported, but rather to be used in the scope of an svgR call. This has ramifications that create multiple issues
 
-## Evaluation of an svgR Call
+### Evaluation of an svgR Call
 
-### A call with parameters not involving Elements
+1 A call with parameters not involving Elements
 
 Parameters not involving elements need to be evaluated in the calling environment
 
-### A svgR call with parameters that are Elements
+2 A svgR call with parameters that are Elements
 
 Since the elements are not exported, evaluation of parameters which are elements
 must be performed within the svgR package environment.
@@ -17,7 +17,7 @@ Currently a merge of the two environments are used, but complexities can occur w
 
  
 
-### A call with parameters that are external functions whose body contains Elements
+3 A call with parameters that are external functions whose body contains Elements
 
 Again elements are not exported:
 Thus functions external to the scope of svgR that reference elements need special care. Two obvious approaches are possible:
